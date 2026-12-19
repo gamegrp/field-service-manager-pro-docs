@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backup &amp; Restore — Field Service Manager Pro</title>
+<meta name="description" content="How to back up and restore Field Service Manager Pro data, with a plain-language explanation of Merge versus Replace All, recovery steps and moving to a new phone.">
+<meta name="author" content="Nitai Studio">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#3b5bdb">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Field Service Manager Pro Documentation">
+<meta property="og:title" content="Backup &amp; Restore — Field Service Manager Pro">
+<meta property="og:description" content="How to back up and restore Field Service Manager Pro data, with a plain-language explanation of Merge versus Replace All, recovery steps and moving to a new phone.">
+<meta property="og:image" content="screenshots/dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Backup & Restore", "description": "How to back up and restore Field Service Manager Pro data, with a plain-language explanation of Merge versus Replace All, recovery steps and moving to a new phone.", "author": {"@type": "Organization", "name": "Nitai Studio"}, "publisher": {"@type": "Organization", "name": "Nitai Studio"}, "about": {"@type": "SoftwareApplication", "name": "Field Service Manager Pro", "operatingSystem": "Android", "applicationCategory": "BusinessApplication", "softwareVersion": "1.0.0"}}</script>
+<script>try{var t=localStorage.getItem('fsm-docs-theme')||((window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="topbar">
+  <button class="hamburger" id="menuBtn" type="button" aria-label="Open navigation menu" aria-controls="sidebar" aria-expanded="false">&#9776;</button>
+  <a class="brand" href="index.html"><span class="brand-mark">FS</span><span class="name">Field Service Manager Pro<small>Documentation &middot; by Nitai Studio</small></span></a>
+  <div class="search-wrap" role="search">
+    <span class="ico" aria-hidden="true">&#128269;</span>
+    <input id="searchInput" type="search" placeholder="Search documentation  ( / )" aria-label="Search documentation" autocomplete="off">
+    <div class="results" id="searchResults" role="listbox"></div>
+  </div>
+  <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">&#9790;</button>
+</header>
+<div class="backdrop" id="backdrop"></div>
+<nav class="sidebar" id="sidebar" aria-label="Documentation navigation"><h4>Overview</h4><a href="index.html">Home</a><a href="getting-started.html">Getting Started</a><a href="requirements.html">Requirements</a><h4>Using the App</h4><a href="dashboard.html">Dashboard</a><a href="customers.html">Customers</a><a href="jobs.html">Jobs</a><a href="technicians.html">Technicians</a><a href="scheduling.html">Scheduling</a><a href="invoices.html">Invoices & Quotations</a><a href="payments.html">Payments</a><a href="reports.html">Reports & Expenses</a><a href="settings.html">Settings</a><h4>Data</h4><a href="backup-restore.html" class="current" aria-current="page">Backup & Restore</a><a href="csv-import.html">CSV Import & Export</a><h4>Reference</h4><a href="job-status.html">Job Status Rules</a><a href="architecture.html">Architecture</a><a href="troubleshooting.html">Troubleshooting</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a><a href="changelog.html">Changelog</a><div class="by"><strong>By Nitai Studio</strong><br>Made in India &#127470;&#127475;<br>Docs for v1.0.0</div></nav>
+<main id="main"><div class="content" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Data</span><span class="sep">/</span><span aria-current="page">Backup & Restore</span></nav>
+<h1>Backup & Restore</h1>
+
+<p class="lead">All your data lives on the device. A backup is the only way to recover it if the phone is lost, reset or replaced &mdash; so make backups regularly.</p>
+<div class="toc"><strong>On this page</strong><ul><li><a href="#what-a-backup-contains">What a backup contains</a></li><li><a href="#create-a-backup">Create a backup</a></li><li><a href="#restore-a-backup">Restore a backup</a></li><li><a href="#merge-vs-replace-all-plain-language">Merge vs Replace All</a></li><li><a href="#move-to-a-new-phone">Move to a new phone</a></li><li><a href="#recovery">If something goes wrong</a></li></ul></div>
+
+<h2 id="what-a-backup-contains">What a backup contains<a class="anchor" href="#what-a-backup-contains" aria-label="Link to this section">#</a></h2>
+<ul>
+ <li>Customers, technicians, jobs and job materials</li>
+ <li>Billing documents (invoices and quotations), line items and payments</li>
+ <li>Expenses</li>
+ <li>Settings such as company profile, currency, prefixes and terms</li>
+</ul>
+<p>Backups are <strong>JSON</strong> files with a manifest and a <strong>SHA-256 checksum</strong>. Before restoring, the app validates the checksum, the schema/version and the fields, and shows a preview with warnings.</p>
+<div class="callout"><strong>Not carried across devices</strong><p>Device-local <strong>signature and logo file paths</strong> are not carried to another device. After restoring on a new phone, re-select your logo in Settings.</p></div>
+
+<h2 id="create-a-backup">Create a backup<a class="anchor" href="#create-a-backup" aria-label="Link to this section">#</a></h2>
+<ol class="steps"><li>Open <strong>Settings</strong> (or the More/workspace menu) and go to <strong>Backup &amp; Restore</strong>.</li><li>Choose <strong>Save Local Snapshot</strong> to keep a copy inside the app, and/or <strong>Export JSON</strong> to create a file you can keep elsewhere.</li><li>Copy or send the exported JSON file somewhere you control (your computer, your own cloud storage, an email to yourself). Keep backups in <strong>two places</strong>.</li></ol>
+<div class="callout warn"><strong>Do not edit the file</strong><p>The backup contains a checksum. Editing the JSON by hand will make validation fail.</p></div>
+
+<h2 id="restore-a-backup">Restore a backup<a class="anchor" href="#restore-a-backup" aria-label="Link to this section">#</a></h2>
+<ol class="steps"><li>Go to <strong>Settings &rarr; Backup &amp; Restore</strong>.</li><li>Choose a <strong>local snapshot</strong> or import a <strong>JSON backup file</strong> created by this app.</li><li>Review the <strong>preview and warnings</strong>.</li><li>Choose a restore mode: <strong>Merge</strong> or <strong>Replace All</strong> (explained below).</li><li>Confirm, then wait for the completion message before closing the app. Restore runs as a single transaction.</li><li>Afterwards, check Dashboard counts, Customers, Jobs and Invoices.</li></ol>
+<div class="callout danger"><strong>Before any restore</strong><p>Create a fresh snapshot/export of the <em>current</em> device data first. Replace All deletes current business data before restoring.</p></div>
+
+<h2 id="merge-vs-replace-all-plain-language">Merge vs Replace All (plain language)<a class="anchor" href="#merge-vs-replace-all-plain-language" aria-label="Link to this section">#</a></h2>
+<p>Think of your phone as a filing cabinet and the backup as a box of files.</p>
+<div class="cards">
+ <div class="card"><h3 id="merge-skip-duplicates">Merge (skip duplicates)<a class="anchor" href="#merge-skip-duplicates" aria-label="Link to this section">#</a></h3><p><strong>&ldquo;Add what&rsquo;s missing; touch nothing else.&rdquo;</strong> Everything already in the app stays exactly as it is. Records from the backup that are not in the app yet are added. If a record already exists, the backup copy is skipped and counted as a duplicate &mdash; it does <em>not</em> overwrite your current version.</p></div>
+ <div class="card"><h3 id="replace-all">Replace All<a class="anchor" href="#replace-all" aria-label="Link to this section">#</a></h3><p><strong>&ldquo;Empty the cabinet, then copy the box in.&rdquo;</strong> The app first clears its current business data, then restores the backup, so afterwards the device matches the backup. Settings in the backup (company profile, currency, prefixes, terms) are restored too.</p></div>
+</div>
+<div class="table-wrap"><table><thead><tr><th></th><th>Merge (skip duplicates)</th><th>Replace All</th></tr></thead><tbody><tr><td>Existing data on the device</td><td>Kept</td><td>Deleted first (customers, technicians, jobs, job materials, billing documents, line items, payments, expenses)</td></tr><tr><td>Records only in the backup</td><td>Added</td><td>Restored</td></tr><tr><td>Record exists in both (same ID / number)</td><td>Backup copy skipped, counted as duplicate</td><td>Not applicable &mdash; current data was cleared</td></tr><tr><td>Settings from the backup</td><td>Not changed</td><td>Restored (company profile, currency, prefixes, terms)</td></tr><tr><td>Risk</td><td>Low &mdash; nothing is deleted</td><td>High &mdash; current data is removed</td></tr><tr><td>Use it when</td><td>You want to combine a backup with what is already on the device</td><td>Moving to a new phone, or the backup is the correct master copy and current data should be discarded</td></tr></tbody></table></div>
+<h3 id="which-should-i-choose">Which should I choose?<a class="anchor" href="#which-should-i-choose" aria-label="Link to this section">#</a></h3>
+<ul>
+ <li><strong>Brand-new or freshly reinstalled app, restoring everything?</strong> Replace All gives an exact copy of the backup.</li>
+ <li><strong>Added a few records on this phone and want older ones back too?</strong> Merge.</li>
+ <li><strong>Not sure?</strong> Choose Merge &mdash; it never deletes. You can always run a Replace All later from a fresh backup.</li>
+</ul>
+<div class="callout warn"><strong>Merge does not update existing records</strong><p>If you expected a restored record to replace a changed one, Merge will not do that &mdash; it skips records that already exist. Use Replace All if the backup should be the master copy.</p></div>
+
+<h2 id="move-to-a-new-phone">Move to a new phone<a class="anchor" href="#move-to-a-new-phone" aria-label="Link to this section">#</a></h2>
+<ol class="steps"><li>On the <strong>old phone</strong>: Settings &rarr; Backup &amp; Restore &rarr; <strong>Export JSON</strong>. Save the file somewhere safe and copy it to the new phone.</li><li>Install the app on the <strong>new phone</strong> and open <strong>Backup &amp; Restore</strong>.</li><li>Import the JSON file, choose <strong>Replace All</strong> and confirm. The new phone now matches the backup.</li><li>Re-select your logo and signature in Settings if needed.</li></ol>
+
+<h2 id="recovery">If something goes wrong</h2>
+<p>See <a href="troubleshooting.html#backup-restore-fails">Backup restore fails</a> for checksum errors, version mismatches and interrupted restores.</p>
+
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="settings.html" rel="prev"><small>&larr; Previous</small>Settings</a><a class="next" href="csv-import.html" rel="next"><small>Next &rarr;</small>CSV Import & Export</a></nav>
+<footer class="site"><span>&copy; Nitai Studio &middot; Made in India &middot; Field Service Manager Pro v1.0.0</span><span>Support: <a href="mailto:nitai.grp16@gmail.com">nitai.grp16@gmail.com</a></span></footer>
+</div></main>
+<button class="totop" id="toTop" type="button" aria-label="Back to top">&uarr;</button>
+</body>
+</html>

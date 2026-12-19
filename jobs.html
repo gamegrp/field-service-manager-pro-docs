@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jobs — Field Service Manager Pro</title>
+<meta name="description" content="Create and manage service jobs in Field Service Manager Pro: auto-numbering, customer and technician assignment, priority, materials, labor and validated status changes.">
+<meta name="author" content="Nitai Studio">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#3b5bdb">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Field Service Manager Pro Documentation">
+<meta property="og:title" content="Jobs — Field Service Manager Pro">
+<meta property="og:description" content="Create and manage service jobs in Field Service Manager Pro: auto-numbering, customer and technician assignment, priority, materials, labor and validated status changes.">
+<meta property="og:image" content="screenshots/dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Jobs", "description": "Create and manage service jobs in Field Service Manager Pro: auto-numbering, customer and technician assignment, priority, materials, labor and validated status changes.", "author": {"@type": "Organization", "name": "Nitai Studio"}, "publisher": {"@type": "Organization", "name": "Nitai Studio"}, "about": {"@type": "SoftwareApplication", "name": "Field Service Manager Pro", "operatingSystem": "Android", "applicationCategory": "BusinessApplication", "softwareVersion": "1.0.0"}}</script>
+<script>try{var t=localStorage.getItem('fsm-docs-theme')||((window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="topbar">
+  <button class="hamburger" id="menuBtn" type="button" aria-label="Open navigation menu" aria-controls="sidebar" aria-expanded="false">&#9776;</button>
+  <a class="brand" href="index.html"><span class="brand-mark">FS</span><span class="name">Field Service Manager Pro<small>Documentation &middot; by Nitai Studio</small></span></a>
+  <div class="search-wrap" role="search">
+    <span class="ico" aria-hidden="true">&#128269;</span>
+    <input id="searchInput" type="search" placeholder="Search documentation  ( / )" aria-label="Search documentation" autocomplete="off">
+    <div class="results" id="searchResults" role="listbox"></div>
+  </div>
+  <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">&#9790;</button>
+</header>
+<div class="backdrop" id="backdrop"></div>
+<nav class="sidebar" id="sidebar" aria-label="Documentation navigation"><h4>Overview</h4><a href="index.html">Home</a><a href="getting-started.html">Getting Started</a><a href="requirements.html">Requirements</a><h4>Using the App</h4><a href="dashboard.html">Dashboard</a><a href="customers.html">Customers</a><a href="jobs.html" class="current" aria-current="page">Jobs</a><a href="technicians.html">Technicians</a><a href="scheduling.html">Scheduling</a><a href="invoices.html">Invoices & Quotations</a><a href="payments.html">Payments</a><a href="reports.html">Reports & Expenses</a><a href="settings.html">Settings</a><h4>Data</h4><a href="backup-restore.html">Backup & Restore</a><a href="csv-import.html">CSV Import & Export</a><h4>Reference</h4><a href="job-status.html">Job Status Rules</a><a href="architecture.html">Architecture</a><a href="troubleshooting.html">Troubleshooting</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a><a href="changelog.html">Changelog</a><div class="by"><strong>By Nitai Studio</strong><br>Made in India &#127470;&#127475;<br>Docs for v1.0.0</div></nav>
+<main id="main"><div class="content" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Using the App</span><span class="sep">/</span><span aria-current="page">Jobs</span></nav>
+<h1>Jobs</h1>
+
+<p class="lead">A job is one piece of field work for a customer &mdash; from first request to completion.</p>
+<div class="gallery" style="grid-template-columns:minmax(0,760px)"><figure class="shot"><img src="screenshots/job-list.png" alt="Job list with search, status filter chips and job cards" width="1600" height="900" loading="lazy"><figcaption><strong>Job list.</strong> Filter by status and priority; each card shows customer and schedule.</figcaption></figure></div>
+<h2 id="what-a-job-contains">What a job contains<a class="anchor" href="#what-a-job-contains" aria-label="Link to this section">#</a></h2>
+<ul>
+ <li>Auto-generated job number using your configured <strong>job prefix</strong></li>
+ <li>Title, customer and (optionally) an assigned technician</li>
+ <li>Service category and <strong>priority</strong></li>
+ <li>Appointment date/time and service address</li>
+ <li>Notes, <strong>materials</strong> and <strong>labor</strong> tracking, and completion details/notes</li>
+ <li>A <strong>status</strong> that follows the rules on <a href="job-status.html">Job Status Rules</a></li>
+</ul>
+<h2 id="create-and-assign-a-job">Create and assign a job<a class="anchor" href="#create-and-assign-a-job" aria-label="Link to this section">#</a></h2>
+<ol class="steps"><li>Tap <strong>Jobs</strong>, then the <strong>+</strong> button.</li><li>Enter a job <strong>title</strong> and choose a <strong>customer</strong>. Select a technician now, or leave the job unassigned and assign later.</li><li>Set the service category, priority, scheduled date/time, service address, notes, materials and labor as needed.</li><li><strong>Save</strong>. The app generates the job number from your prefix.</li><li>To update progress, open the job and change its <strong>status</strong>. Only valid next states are allowed.</li><li>To reschedule, open the job from <strong>Jobs</strong> or <strong>Schedule</strong> and edit the appointment date/time.</li></ol>
+<h2 id="search-and-filter">Search and filter<a class="anchor" href="#search-and-filter" aria-label="Link to this section">#</a></h2>
+<p>The search box finds jobs by number, title, customer or category. Filter chips narrow the list by status (All, Pending, Scheduled, In Progress, On Hold, &hellip;) and by priority.</p>
+<h2 id="status-changes">Status changes<a class="anchor" href="#status-changes" aria-label="Link to this section">#</a></h2>
+<p>The app uses a state machine so a job cannot jump into an invalid state &mdash; for example it cannot go straight from Pending or Scheduled to Completed. The full table and diagram are on <a href="job-status.html">Job Status Rules</a>.</p>
+<h2 id="invoicing-a-job">Invoicing a job<a class="anchor" href="#invoicing-a-job" aria-label="Link to this section">#</a></h2>
+<p>An invoice can be linked to a job (the invoice screen shows the <em>Linked Job</em>). See <a href="invoices.html">Invoices &amp; Quotations</a>.</p>
+
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="customers.html" rel="prev"><small>&larr; Previous</small>Customers</a><a class="next" href="technicians.html" rel="next"><small>Next &rarr;</small>Technicians</a></nav>
+<footer class="site"><span>&copy; Nitai Studio &middot; Made in India &middot; Field Service Manager Pro v1.0.0</span><span>Support: <a href="mailto:nitai.grp16@gmail.com">nitai.grp16@gmail.com</a></span></footer>
+</div></main>
+<button class="totop" id="toTop" type="button" aria-label="Back to top">&uarr;</button>
+</body>
+</html>

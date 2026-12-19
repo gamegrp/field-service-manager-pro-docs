@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payments — Field Service Manager Pro</title>
+<meta name="description" content="Record manual payments against invoices in Field Service Manager Pro: cash, bank transfer, card (manual), check, digital/UPI or other, with automatic balance recalculation.">
+<meta name="author" content="Nitai Studio">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#3b5bdb">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Field Service Manager Pro Documentation">
+<meta property="og:title" content="Payments — Field Service Manager Pro">
+<meta property="og:description" content="Record manual payments against invoices in Field Service Manager Pro: cash, bank transfer, card (manual), check, digital/UPI or other, with automatic balance recalculation.">
+<meta property="og:image" content="screenshots/dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Payments", "description": "Record manual payments against invoices in Field Service Manager Pro: cash, bank transfer, card (manual), check, digital/UPI or other, with automatic balance recalculation.", "author": {"@type": "Organization", "name": "Nitai Studio"}, "publisher": {"@type": "Organization", "name": "Nitai Studio"}, "about": {"@type": "SoftwareApplication", "name": "Field Service Manager Pro", "operatingSystem": "Android", "applicationCategory": "BusinessApplication", "softwareVersion": "1.0.0"}}</script>
+<script>try{var t=localStorage.getItem('fsm-docs-theme')||((window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="topbar">
+  <button class="hamburger" id="menuBtn" type="button" aria-label="Open navigation menu" aria-controls="sidebar" aria-expanded="false">&#9776;</button>
+  <a class="brand" href="index.html"><span class="brand-mark">FS</span><span class="name">Field Service Manager Pro<small>Documentation &middot; by Nitai Studio</small></span></a>
+  <div class="search-wrap" role="search">
+    <span class="ico" aria-hidden="true">&#128269;</span>
+    <input id="searchInput" type="search" placeholder="Search documentation  ( / )" aria-label="Search documentation" autocomplete="off">
+    <div class="results" id="searchResults" role="listbox"></div>
+  </div>
+  <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">&#9790;</button>
+</header>
+<div class="backdrop" id="backdrop"></div>
+<nav class="sidebar" id="sidebar" aria-label="Documentation navigation"><h4>Overview</h4><a href="index.html">Home</a><a href="getting-started.html">Getting Started</a><a href="requirements.html">Requirements</a><h4>Using the App</h4><a href="dashboard.html">Dashboard</a><a href="customers.html">Customers</a><a href="jobs.html">Jobs</a><a href="technicians.html">Technicians</a><a href="scheduling.html">Scheduling</a><a href="invoices.html">Invoices & Quotations</a><a href="payments.html" class="current" aria-current="page">Payments</a><a href="reports.html">Reports & Expenses</a><a href="settings.html">Settings</a><h4>Data</h4><a href="backup-restore.html">Backup & Restore</a><a href="csv-import.html">CSV Import & Export</a><h4>Reference</h4><a href="job-status.html">Job Status Rules</a><a href="architecture.html">Architecture</a><a href="troubleshooting.html">Troubleshooting</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a><a href="changelog.html">Changelog</a><div class="by"><strong>By Nitai Studio</strong><br>Made in India &#127470;&#127475;<br>Docs for v1.0.0</div></nav>
+<main id="main"><div class="content" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Using the App</span><span class="sep">/</span><span aria-current="page">Payments</span></nav>
+<h1>Payments</h1>
+
+<p class="lead">Payments in this app are <strong>records you enter by hand</strong>. The app tracks what you were paid; it does not collect money.</p>
+<div class="callout warn"><strong>No online payment processing</strong><p>&ldquo;Card (Manual)&rdquo; and &ldquo;Digital/UPI&rdquo; are record-keeping labels only. The app does not connect to a payment gateway or process real card or online payments. Collect money through your own real-world process, then record it here.</p></div>
+<h2 id="payment-methods">Payment methods<a class="anchor" href="#payment-methods" aria-label="Link to this section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Method</th><th>Use it to record</th></tr></thead><tbody><tr><td>Cash</td><td>Cash received</td></tr><tr><td>Bank Transfer</td><td>Money received by transfer</td></tr><tr><td>Card (Manual)</td><td>A card payment taken outside the app</td></tr><tr><td>Check</td><td>A cheque/check received</td></tr><tr><td>Digital/UPI</td><td>A digital wallet or UPI payment taken outside the app</td></tr><tr><td>Other</td><td>Anything else</td></tr></tbody></table></div>
+<h2 id="record-a-payment">Record a payment<a class="anchor" href="#record-a-payment" aria-label="Link to this section">#</a></h2>
+<ol class="steps"><li>Open the invoice from <strong>Billing</strong>.</li><li>Tap <strong>Record Payment</strong> and enter the amount.</li><li>Choose a method and add a note or reference if useful.</li><li><strong>Save</strong>. The app recalculates the amount paid and balance due and updates the invoice status (for example <em>Partial</em> or <em>Paid</em>).</li></ol>
+<h2 id="partial-payments">Partial payments<a class="anchor" href="#partial-payments" aria-label="Link to this section">#</a></h2>
+<p>You can record several payments against one invoice. Each is logged, and the balance is recalculated automatically after every entry. The Dashboard and Reports reflect the new totals.</p>
+
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="invoices.html" rel="prev"><small>&larr; Previous</small>Invoices & Quotations</a><a class="next" href="reports.html" rel="next"><small>Next &rarr;</small>Reports & Expenses</a></nav>
+<footer class="site"><span>&copy; Nitai Studio &middot; Made in India &middot; Field Service Manager Pro v1.0.0</span><span>Support: <a href="mailto:nitai.grp16@gmail.com">nitai.grp16@gmail.com</a></span></footer>
+</div></main>
+<button class="totop" id="toTop" type="button" aria-label="Back to top">&uarr;</button>
+</body>
+</html>

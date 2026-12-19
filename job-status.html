@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Status Rules — Field Service Manager Pro</title>
+<meta name="description" content="Job status transition table and diagram for Field Service Manager Pro: Pending, Scheduled, In Progress, On Hold, Completed and Cancelled.">
+<meta name="author" content="Nitai Studio">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#3b5bdb">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Field Service Manager Pro Documentation">
+<meta property="og:title" content="Job Status Rules — Field Service Manager Pro">
+<meta property="og:description" content="Job status transition table and diagram for Field Service Manager Pro: Pending, Scheduled, In Progress, On Hold, Completed and Cancelled.">
+<meta property="og:image" content="screenshots/dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Job Status Rules", "description": "Job status transition table and diagram for Field Service Manager Pro: Pending, Scheduled, In Progress, On Hold, Completed and Cancelled.", "author": {"@type": "Organization", "name": "Nitai Studio"}, "publisher": {"@type": "Organization", "name": "Nitai Studio"}, "about": {"@type": "SoftwareApplication", "name": "Field Service Manager Pro", "operatingSystem": "Android", "applicationCategory": "BusinessApplication", "softwareVersion": "1.0.0"}}</script>
+<script>try{var t=localStorage.getItem('fsm-docs-theme')||((window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="topbar">
+  <button class="hamburger" id="menuBtn" type="button" aria-label="Open navigation menu" aria-controls="sidebar" aria-expanded="false">&#9776;</button>
+  <a class="brand" href="index.html"><span class="brand-mark">FS</span><span class="name">Field Service Manager Pro<small>Documentation &middot; by Nitai Studio</small></span></a>
+  <div class="search-wrap" role="search">
+    <span class="ico" aria-hidden="true">&#128269;</span>
+    <input id="searchInput" type="search" placeholder="Search documentation  ( / )" aria-label="Search documentation" autocomplete="off">
+    <div class="results" id="searchResults" role="listbox"></div>
+  </div>
+  <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">&#9790;</button>
+</header>
+<div class="backdrop" id="backdrop"></div>
+<nav class="sidebar" id="sidebar" aria-label="Documentation navigation"><h4>Overview</h4><a href="index.html">Home</a><a href="getting-started.html">Getting Started</a><a href="requirements.html">Requirements</a><h4>Using the App</h4><a href="dashboard.html">Dashboard</a><a href="customers.html">Customers</a><a href="jobs.html">Jobs</a><a href="technicians.html">Technicians</a><a href="scheduling.html">Scheduling</a><a href="invoices.html">Invoices & Quotations</a><a href="payments.html">Payments</a><a href="reports.html">Reports & Expenses</a><a href="settings.html">Settings</a><h4>Data</h4><a href="backup-restore.html">Backup & Restore</a><a href="csv-import.html">CSV Import & Export</a><h4>Reference</h4><a href="job-status.html" class="current" aria-current="page">Job Status Rules</a><a href="architecture.html">Architecture</a><a href="troubleshooting.html">Troubleshooting</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a><a href="changelog.html">Changelog</a><div class="by"><strong>By Nitai Studio</strong><br>Made in India &#127470;&#127475;<br>Docs for v1.0.0</div></nav>
+<main id="main"><div class="content" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Reference</span><span class="sep">/</span><span aria-current="page">Job Status Rules</span></nav>
+<h1>Job Status Rules</h1>
+
+<p class="lead">Job status changes are enforced by a state machine so records never land in an invalid state. The screen only offers valid next statuses, and the repository also rejects invalid changes.</p>
+<h2 id="transition-table">Transition table<a class="anchor" href="#transition-table" aria-label="Link to this section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Current status</th><th>Allowed next statuses</th><th>Notes</th></tr></thead><tbody><tr><td><strong>Pending</strong></td><td>Scheduled, In Progress, On Hold, Cancelled</td><td>New work can be scheduled, started, paused or cancelled.</td></tr><tr><td><strong>Scheduled</strong></td><td>Pending, In Progress, On Hold, Cancelled</td><td>Can move back to Pending or proceed to work.</td></tr><tr><td><strong>In Progress</strong></td><td>On Hold, Completed, Scheduled, Cancelled</td><td>The only status that can lead to Completed.</td></tr><tr><td><strong>On Hold</strong></td><td>Pending, Scheduled, In Progress, Cancelled</td><td>Paused work can be resumed or re-planned.</td></tr><tr><td><strong>Completed</strong></td><td>In Progress</td><td>Controlled reopen, only when rework is needed.</td></tr><tr><td><strong>Cancelled</strong></td><td>Pending, Scheduled</td><td>Cancelled work can be reopened or rescheduled.</td></tr></tbody></table></div>
+<h2 id="diagram">Diagram<a class="anchor" href="#diagram" aria-label="Link to this section">#</a></h2>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" role="img" aria-labelledby="jst jsd"><title id="jst">Job status transition diagram</title><desc id="jsd">Six job statuses: Pending, Scheduled, In Progress, On Hold, Completed and Cancelled, with arrows for each allowed transition.</desc><defs>
+<marker id="jsah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrow"/></marker>
+</defs><line class="edge" x1="356.0" y1="90.0" x2="504.0" y2="90.0" marker-end="url(#jsah)" marker-start="url(#jsah)"/><line class="edge" x1="290.0" y1="117.0" x2="290.0" y2="343.0" marker-end="url(#jsah)" marker-start="url(#jsah)"/><line class="edge" x1="543.0" y1="117.0" x2="317.0" y2="343.0" marker-end="url(#jsah)" marker-start="url(#jsah)"/><line class="edge" x1="570.0" y1="117.0" x2="570.0" y2="343.0" marker-end="url(#jsah)" marker-start="url(#jsah)"/><line class="edge" x1="356.0" y1="370.0" x2="504.0" y2="370.0" marker-end="url(#jsah)" marker-start="url(#jsah)"/><line class="edge" x1="609.5" y1="343.0" x2="735.5" y2="257.0" marker-end="url(#jsah)" marker-start="url(#jsah)"/><line class="edge" x1="251.4" y1="117.0" x2="128.6" y2="203.0" marker-end="url(#jsah)" marker-start="url(#jsah)"/><line class="edge" x1="504.0" y1="109.2" x2="156.0" y2="210.8" marker-end="url(#jsah)" marker-start="url(#jsah)"/><line class="edge" x1="317.0" y1="117.0" x2="543.0" y2="343.0" marker-end="url(#jsah)"/><line class="edge" x1="504.0" y1="350.8" x2="156.0" y2="249.2" marker-end="url(#jsah)"/><line class="edge" x1="251.4" y1="343.0" x2="128.6" y2="257.0" marker-end="url(#jsah)"/><rect class="node-bad" x="28.0" y="207.0" width="124" height="46" rx="23"/><text class="lbl" x="90.0" y="235.0">Cancelled</text><rect class="node2" x="228.0" y="67.0" width="124" height="46" rx="23"/><text class="lbl" x="290.0" y="95.0">Pending</text><rect class="node2" x="228.0" y="347.0" width="124" height="46" rx="23"/><text class="lbl" x="290.0" y="375.0">On Hold</text><rect class="node2" x="508.0" y="67.0" width="124" height="46" rx="23"/><text class="lbl" x="570.0" y="95.0">Scheduled</text><rect class="node2" x="508.0" y="347.0" width="124" height="46" rx="23"/><text class="lbl" x="570.0" y="375.0">In Progress</text><rect class="node-ok" x="713.0" y="207.0" width="124" height="46" rx="23"/><text class="lbl" x="775.0" y="235.0">Completed</text><text class="sub" x="430" y="452">Double arrow = allowed in both directions · single arrow = one direction only</text><text class="sub" x="775" y="272">Reopen only</text><text class="sub" x="775" y="288">→ In Progress</text></svg><figcaption>Allowed job status transitions. Standalone copy: <a href="assets/images/job-status.svg">job-status.svg</a></figcaption></figure>
+<h2 id="key-points">Key points<a class="anchor" href="#key-points" aria-label="Link to this section">#</a></h2>
+<ul>
+ <li>A job <strong>cannot</strong> jump from Pending or Scheduled directly to Completed &mdash; it must pass through <strong>In Progress</strong>.</li>
+ <li>A typical path is <strong>Pending &rarr; Scheduled &rarr; In Progress &rarr; Completed</strong>.</li>
+ <li>Completed jobs can only be reopened to <strong>In Progress</strong>.</li>
+ <li>Cancelled jobs can be brought back as <strong>Pending</strong> or <strong>Scheduled</strong>.</li>
+</ul>
+<h2 id="for-developers">For developers<a class="anchor" href="#for-developers" aria-label="Link to this section">#</a></h2>
+<p>The rules live in <code>core/domain/JobStatusMachine.kt</code>. To add a status, update <code>JobStatus</code>, <code>JobStatusMachine.allowedTransitions</code>, the UI labels/icons and any reporting/filter logic, and add tests before shipping.</p>
+
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="csv-import.html" rel="prev"><small>&larr; Previous</small>CSV Import & Export</a><a class="next" href="architecture.html" rel="next"><small>Next &rarr;</small>Architecture</a></nav>
+<footer class="site"><span>&copy; Nitai Studio &middot; Made in India &middot; Field Service Manager Pro v1.0.0</span><span>Support: <a href="mailto:nitai.grp16@gmail.com">nitai.grp16@gmail.com</a></span></footer>
+</div></main>
+<button class="totop" id="toTop" type="button" aria-label="Back to top">&uarr;</button>
+</body>
+</html>

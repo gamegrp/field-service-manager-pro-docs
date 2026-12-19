@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scheduling — Field Service Manager Pro</title>
+<meta name="description" content="Plan appointments in Field Service Manager Pro with Day, Week and Month calendar views, rescheduling, upcoming appointments and optional local reminders.">
+<meta name="author" content="Nitai Studio">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#3b5bdb">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Field Service Manager Pro Documentation">
+<meta property="og:title" content="Scheduling — Field Service Manager Pro">
+<meta property="og:description" content="Plan appointments in Field Service Manager Pro with Day, Week and Month calendar views, rescheduling, upcoming appointments and optional local reminders.">
+<meta property="og:image" content="screenshots/dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Scheduling", "description": "Plan appointments in Field Service Manager Pro with Day, Week and Month calendar views, rescheduling, upcoming appointments and optional local reminders.", "author": {"@type": "Organization", "name": "Nitai Studio"}, "publisher": {"@type": "Organization", "name": "Nitai Studio"}, "about": {"@type": "SoftwareApplication", "name": "Field Service Manager Pro", "operatingSystem": "Android", "applicationCategory": "BusinessApplication", "softwareVersion": "1.0.0"}}</script>
+<script>try{var t=localStorage.getItem('fsm-docs-theme')||((window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="topbar">
+  <button class="hamburger" id="menuBtn" type="button" aria-label="Open navigation menu" aria-controls="sidebar" aria-expanded="false">&#9776;</button>
+  <a class="brand" href="index.html"><span class="brand-mark">FS</span><span class="name">Field Service Manager Pro<small>Documentation &middot; by Nitai Studio</small></span></a>
+  <div class="search-wrap" role="search">
+    <span class="ico" aria-hidden="true">&#128269;</span>
+    <input id="searchInput" type="search" placeholder="Search documentation  ( / )" aria-label="Search documentation" autocomplete="off">
+    <div class="results" id="searchResults" role="listbox"></div>
+  </div>
+  <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">&#9790;</button>
+</header>
+<div class="backdrop" id="backdrop"></div>
+<nav class="sidebar" id="sidebar" aria-label="Documentation navigation"><h4>Overview</h4><a href="index.html">Home</a><a href="getting-started.html">Getting Started</a><a href="requirements.html">Requirements</a><h4>Using the App</h4><a href="dashboard.html">Dashboard</a><a href="customers.html">Customers</a><a href="jobs.html">Jobs</a><a href="technicians.html">Technicians</a><a href="scheduling.html" class="current" aria-current="page">Scheduling</a><a href="invoices.html">Invoices & Quotations</a><a href="payments.html">Payments</a><a href="reports.html">Reports & Expenses</a><a href="settings.html">Settings</a><h4>Data</h4><a href="backup-restore.html">Backup & Restore</a><a href="csv-import.html">CSV Import & Export</a><h4>Reference</h4><a href="job-status.html">Job Status Rules</a><a href="architecture.html">Architecture</a><a href="troubleshooting.html">Troubleshooting</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a><a href="changelog.html">Changelog</a><div class="by"><strong>By Nitai Studio</strong><br>Made in India &#127470;&#127475;<br>Docs for v1.0.0</div></nav>
+<main id="main"><div class="content" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Using the App</span><span class="sep">/</span><span aria-current="page">Scheduling</span></nav>
+<h1>Scheduling</h1>
+
+<p class="lead">The <strong>Schedule</strong> tab shows your appointments on a calendar.</p>
+<div class="gallery" style="grid-template-columns:minmax(0,760px)"><figure class="shot"><img src="screenshots/scheduling-calendar.png" alt="Scheduling calendar in Month view with dots on days that have jobs and the selected day&#x27;s appointment list" width="1600" height="900" loading="lazy"><figcaption><strong>Scheduling calendar.</strong> Month view with job indicator dots and the selected day&rsquo;s appointments.</figcaption></figure></div>
+<h2 id="views">Views<a class="anchor" href="#views" aria-label="Link to this section">#</a></h2>
+<ul>
+ <li><strong>Day</strong>, <strong>Week</strong> and <strong>Month</strong> views (switch at the top of the screen).</li>
+ <li>Days that have jobs show indicator dots; select a day to list its appointments with time, job, technician and status.</li>
+ <li>A <strong>Today</strong> shortcut jumps back to the current date.</li>
+</ul>
+<h2 id="reschedule-an-appointment">Reschedule an appointment<a class="anchor" href="#reschedule-an-appointment" aria-label="Link to this section">#</a></h2>
+<ol class="steps"><li>Open the job from <strong>Schedule</strong> or <strong>Jobs</strong>.</li><li>Edit the <strong>appointment date/time</strong> and save.</li><li>If needed, update the job status (for example to <em>Scheduled</em>) &mdash; see <a href='job-status.html'>Job Status Rules</a>.</li></ol>
+<h2 id="reminders">Reminders<a class="anchor" href="#reminders" aria-label="Link to this section">#</a></h2>
+<p>Optional local reminders for appointments (and backups) are scheduled with Android WorkManager and shown as notifications. To receive them:</p>
+<ul>
+ <li>Enable reminders in <a href="settings.html">Settings</a>.</li>
+ <li>On Android 13 or newer, allow the <strong>Notifications</strong> permission.</li>
+ <li>Make sure the job has a valid appointment time in the <strong>future</strong>.</li>
+ <li>If your device delays background work, relax battery-optimisation limits for the app.</li>
+</ul>
+<p>Having trouble? See <a href="troubleshooting.html#reminders-do-not-appear">Reminders do not appear</a>.</p>
+
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="technicians.html" rel="prev"><small>&larr; Previous</small>Technicians</a><a class="next" href="invoices.html" rel="next"><small>Next &rarr;</small>Invoices & Quotations</a></nav>
+<footer class="site"><span>&copy; Nitai Studio &middot; Made in India &middot; Field Service Manager Pro v1.0.0</span><span>Support: <a href="mailto:nitai.grp16@gmail.com">nitai.grp16@gmail.com</a></span></footer>
+</div></main>
+<button class="totop" id="toTop" type="button" aria-label="Back to top">&uarr;</button>
+</body>
+</html>

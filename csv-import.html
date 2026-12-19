@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSV Import &amp; Export — Field Service Manager Pro</title>
+<meta name="description" content="Customer CSV import specification for Field Service Manager Pro: accepted headers, required fields, sample row, duplicate rules, 5 MB limit and formula-safe export.">
+<meta name="author" content="Nitai Studio">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#3b5bdb">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Field Service Manager Pro Documentation">
+<meta property="og:title" content="CSV Import &amp; Export — Field Service Manager Pro">
+<meta property="og:description" content="Customer CSV import specification for Field Service Manager Pro: accepted headers, required fields, sample row, duplicate rules, 5 MB limit and formula-safe export.">
+<meta property="og:image" content="screenshots/dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "CSV Import & Export", "description": "Customer CSV import specification for Field Service Manager Pro: accepted headers, required fields, sample row, duplicate rules, 5 MB limit and formula-safe export.", "author": {"@type": "Organization", "name": "Nitai Studio"}, "publisher": {"@type": "Organization", "name": "Nitai Studio"}, "about": {"@type": "SoftwareApplication", "name": "Field Service Manager Pro", "operatingSystem": "Android", "applicationCategory": "BusinessApplication", "softwareVersion": "1.0.0"}}</script>
+<script>try{var t=localStorage.getItem('fsm-docs-theme')||((window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="topbar">
+  <button class="hamburger" id="menuBtn" type="button" aria-label="Open navigation menu" aria-controls="sidebar" aria-expanded="false">&#9776;</button>
+  <a class="brand" href="index.html"><span class="brand-mark">FS</span><span class="name">Field Service Manager Pro<small>Documentation &middot; by Nitai Studio</small></span></a>
+  <div class="search-wrap" role="search">
+    <span class="ico" aria-hidden="true">&#128269;</span>
+    <input id="searchInput" type="search" placeholder="Search documentation  ( / )" aria-label="Search documentation" autocomplete="off">
+    <div class="results" id="searchResults" role="listbox"></div>
+  </div>
+  <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">&#9790;</button>
+</header>
+<div class="backdrop" id="backdrop"></div>
+<nav class="sidebar" id="sidebar" aria-label="Documentation navigation"><h4>Overview</h4><a href="index.html">Home</a><a href="getting-started.html">Getting Started</a><a href="requirements.html">Requirements</a><h4>Using the App</h4><a href="dashboard.html">Dashboard</a><a href="customers.html">Customers</a><a href="jobs.html">Jobs</a><a href="technicians.html">Technicians</a><a href="scheduling.html">Scheduling</a><a href="invoices.html">Invoices & Quotations</a><a href="payments.html">Payments</a><a href="reports.html">Reports & Expenses</a><a href="settings.html">Settings</a><h4>Data</h4><a href="backup-restore.html">Backup & Restore</a><a href="csv-import.html" class="current" aria-current="page">CSV Import & Export</a><h4>Reference</h4><a href="job-status.html">Job Status Rules</a><a href="architecture.html">Architecture</a><a href="troubleshooting.html">Troubleshooting</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a><a href="changelog.html">Changelog</a><div class="by"><strong>By Nitai Studio</strong><br>Made in India &#127470;&#127475;<br>Docs for v1.0.0</div></nav>
+<main id="main"><div class="content" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Data</span><span class="sep">/</span><span aria-current="page">CSV Import & Export</span></nav>
+<h1>CSV Import & Export</h1>
+
+<p class="lead">You can add many customers at once from a CSV file. This page is the exact specification.</p>
+<h2 id="file-requirements">File requirements<a class="anchor" href="#file-requirements" aria-label="Link to this section">#</a></h2>
+<ul>
+ <li>Plain <strong>CSV</strong> (comma-separated), saved as <strong>UTF-8</strong> text.</li>
+ <li>Maximum size <strong>5 MB</strong>.</li>
+ <li>A <strong>header row is recommended</strong>. Files without a header are also accepted using the default column order (Name, Company, Phone, Email, Address, Notes).</li>
+ <li>Wrap any value that contains a comma in double quotes, e.g. <code>"12 Lake View Road, Springfield"</code>.</li>
+</ul>
+<h2 id="columns">Columns<a class="anchor" href="#columns" aria-label="Link to this section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Field</th><th>Accepted header names</th><th>Required</th><th>Notes</th></tr></thead><tbody><tr><td>Name</td><td><code>name</code>, <code>full name</code>, <code>customer</code>, <code>customer name</code></td><td><strong>Yes</strong></td><td>Row is invalid if the name is blank.</td></tr><tr><td>Company</td><td><code>company</code>, <code>organization</code>, <code>business</code></td><td>No</td><td>Optional business name.</td></tr><tr><td>Phone</td><td><code>phone</code>, <code>phone number</code>, <code>tel</code>, <code>mobile</code></td><td>No</td><td>Also used (with name and email) for duplicate detection.</td></tr><tr><td>Email</td><td><code>email</code>, <code>email address</code></td><td>No</td><td>If filled, it must be a valid email address or the row is invalid.</td></tr><tr><td>Address</td><td><code>address</code>, <code>street address</code></td><td>No</td><td>Service/billing address text.</td></tr><tr><td>Notes</td><td><code>notes</code>, <code>note</code></td><td>No</td><td>Free-form notes.</td></tr></tbody></table></div>
+<h2 id="sample-file">Sample file<a class="anchor" href="#sample-file" aria-label="Link to this section">#</a></h2>
+<pre><code>Name,Company,Phone,Email,Address,Notes
+Aarav Sharma,Sharma Facilities,+1 555 0101,aarav.sharma@example.com,"12 Lake View Road, Springfield",Prefers morning visits
+Mina Patel,Patel Properties,+1 555 0102,mina.patel@example.com,"88 River Street, Springfield",Gate code with owner</code></pre>
+<p><a href="sample-data/customers-sample.csv" download>Download customers-sample.csv</a></p>
+<h3 id="sample-row-explained">Sample row explained<a class="anchor" href="#sample-row-explained" aria-label="Link to this section">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>Column</th><th>Value in first row</th><th>Why</th></tr></thead><tbody><tr><td>Name</td><td>Aarav Sharma</td><td>Required</td></tr><tr><td>Company</td><td>Sharma Facilities</td><td>Optional</td></tr><tr><td>Phone</td><td>+1 555 0101</td><td>Optional; used for duplicate check</td></tr><tr><td>Email</td><td>aarav.sharma@example.com</td><td>Valid address, so the row is accepted</td></tr><tr><td>Address</td><td>"12 Lake View Road, Springfield"</td><td>Quoted because it contains a comma</td></tr><tr><td>Notes</td><td>Prefers morning visits</td><td>Free text</td></tr></tbody></table></div>
+<h2 id="import-rules">Import rules<a class="anchor" href="#import-rules" aria-label="Link to this section">#</a></h2>
+<ul>
+ <li>Rows with a <strong>blank name</strong> are counted as invalid.</li>
+ <li>Rows with an <strong>invalid email</strong> are counted as invalid.</li>
+ <li><strong>Duplicates are skipped.</strong> A normalised key of <em>name + phone + email</em> is compared with the rows in the file and with customers already in the app.</li>
+ <li>Valid, non-duplicate rows are added as new customers.</li>
+</ul>
+<h2 id="export-safety">Export safety</h2>
+<p>When the app exports CSV (for example reports), values that start with spreadsheet formula-trigger characters are neutralised so a spreadsheet will not execute them as formulas.</p>
+<h2 id="tips-for-preparing-a-file-in-a-spreadsheet">Tips for preparing a file in a spreadsheet<a class="anchor" href="#tips-for-preparing-a-file-in-a-spreadsheet" aria-label="Link to this section">#</a></h2>
+<ol class="steps"><li>Create the six columns in the same order as above.</li><li>Delete empty rows and check emails.</li><li>Use <em>Save As &rarr; CSV UTF-8</em>.</li><li>Check the file size is under 5 MB.</li></ol>
+<p>If rows are rejected, see <a href="troubleshooting.html#csv-import-row-is-rejected">CSV import row is rejected</a>.</p>
+
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="backup-restore.html" rel="prev"><small>&larr; Previous</small>Backup & Restore</a><a class="next" href="job-status.html" rel="next"><small>Next &rarr;</small>Job Status Rules</a></nav>
+<footer class="site"><span>&copy; Nitai Studio &middot; Made in India &middot; Field Service Manager Pro v1.0.0</span><span>Support: <a href="mailto:nitai.grp16@gmail.com">nitai.grp16@gmail.com</a></span></footer>
+</div></main>
+<button class="totop" id="toTop" type="button" aria-label="Back to top">&uarr;</button>
+</body>
+</html>

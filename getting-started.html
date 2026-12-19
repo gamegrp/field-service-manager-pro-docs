@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting Started — Field Service Manager Pro</title>
+<meta name="description" content="Open, configure and build the Field Service Manager Pro Android Studio project, then complete first-run setup in the app.">
+<meta name="author" content="Nitai Studio">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#3b5bdb">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Field Service Manager Pro Documentation">
+<meta property="og:title" content="Getting Started — Field Service Manager Pro">
+<meta property="og:description" content="Open, configure and build the Field Service Manager Pro Android Studio project, then complete first-run setup in the app.">
+<meta property="og:image" content="screenshots/dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Getting Started", "description": "Open, configure and build the Field Service Manager Pro Android Studio project, then complete first-run setup in the app.", "author": {"@type": "Organization", "name": "Nitai Studio"}, "publisher": {"@type": "Organization", "name": "Nitai Studio"}, "about": {"@type": "SoftwareApplication", "name": "Field Service Manager Pro", "operatingSystem": "Android", "applicationCategory": "BusinessApplication", "softwareVersion": "1.0.0"}}</script>
+<script>try{var t=localStorage.getItem('fsm-docs-theme')||((window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="topbar">
+  <button class="hamburger" id="menuBtn" type="button" aria-label="Open navigation menu" aria-controls="sidebar" aria-expanded="false">&#9776;</button>
+  <a class="brand" href="index.html"><span class="brand-mark">FS</span><span class="name">Field Service Manager Pro<small>Documentation &middot; by Nitai Studio</small></span></a>
+  <div class="search-wrap" role="search">
+    <span class="ico" aria-hidden="true">&#128269;</span>
+    <input id="searchInput" type="search" placeholder="Search documentation  ( / )" aria-label="Search documentation" autocomplete="off">
+    <div class="results" id="searchResults" role="listbox"></div>
+  </div>
+  <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">&#9790;</button>
+</header>
+<div class="backdrop" id="backdrop"></div>
+<nav class="sidebar" id="sidebar" aria-label="Documentation navigation"><h4>Overview</h4><a href="index.html">Home</a><a href="getting-started.html" class="current" aria-current="page">Getting Started</a><a href="requirements.html">Requirements</a><h4>Using the App</h4><a href="dashboard.html">Dashboard</a><a href="customers.html">Customers</a><a href="jobs.html">Jobs</a><a href="technicians.html">Technicians</a><a href="scheduling.html">Scheduling</a><a href="invoices.html">Invoices & Quotations</a><a href="payments.html">Payments</a><a href="reports.html">Reports & Expenses</a><a href="settings.html">Settings</a><h4>Data</h4><a href="backup-restore.html">Backup & Restore</a><a href="csv-import.html">CSV Import & Export</a><h4>Reference</h4><a href="job-status.html">Job Status Rules</a><a href="architecture.html">Architecture</a><a href="troubleshooting.html">Troubleshooting</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a><a href="changelog.html">Changelog</a><div class="by"><strong>By Nitai Studio</strong><br>Made in India &#127470;&#127475;<br>Docs for v1.0.0</div></nav>
+<main id="main"><div class="content" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Overview</span><span class="sep">/</span><span aria-current="page">Getting Started</span></nav>
+<h1>Getting Started</h1>
+
+<p class="lead">This page has two parts: building the project from source (for the developer who bought it) and first-run setup inside the app (for the business owner).</p>
+
+<h2 id="part-1-mdash-build-the-project">Part 1 &mdash; Build the project<a class="anchor" href="#part-1-mdash-build-the-project" aria-label="Link to this section">#</a></h2>
+<div class="callout"><strong>Before you start</strong><p>You need a computer with internet access for the first Gradle sync (build dependencies are downloaded then). The finished app itself works offline. Full version details are on the <a href='requirements.html'>Requirements</a> page.</p></div>
+<ol class="steps"><li><strong>Extract the package.</strong> Unzip <code>FieldServiceManagerPro-CodeCanyon.zip</code>. Avoid a folder path with special characters or spaces if your environment is sensitive to them.</li><li><strong>Install Android Studio</strong> (a current stable release that supports Android Gradle Plugin 9.1.1 and Gradle 9.3.1).</li><li><strong>Install JDK 17 or newer.</strong> If Android Studio does not find it, set <code>JAVA_HOME</code> or choose it under <em>Settings &rarr; Gradle JDK</em>.</li><li><strong>Install Android SDK Platform 37</strong> from <em>Tools &rarr; SDK Manager &rarr; SDK Platforms</em>, plus current Build Tools from the <em>SDK Tools</em> tab.</li><li><strong>Open the project.</strong> Choose <em>File &rarr; Open</em> and select the extracted folder that contains <code>settings.gradle.kts</code>. Trust the Gradle project when asked.</li><li><strong>Sync Gradle.</strong> The bundled Gradle wrapper (9.3.1) runs automatically. If dependencies fail to resolve, check your connection and proxy settings.</li><li><strong>Run or build.</strong> Press <em>Run</em> with an emulator/device attached, or use the commands below.</li></ol>
+<pre><code># Build a debug APK
+./gradlew :app:assembleDebug
+# Output: app/build/outputs/apk/debug/app-debug.apk
+
+# Run unit tests
+./gradlew :app:testDebugUnitTest</code></pre>
+<p>For a signed release build, supply your own keystore through the environment/Gradle properties <code>KEYSTORE_PATH</code>, <code>STORE_PASSWORD</code> and <code>KEY_PASSWORD</code>. No keystore or password is included in the package, and <code>local.properties</code> is intentionally excluded because it holds a machine-specific SDK path (Android Studio recreates it).</p>
+
+<h3 id="customising-the-app">Customising the app<a class="anchor" href="#customising-the-app" aria-label="Link to this section">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>What</th><th>Where</th></tr></thead><tbody><tr><td>Application ID, version</td><td><code>app/build.gradle.kts</code> &rarr; <code>defaultConfig {{ applicationId, versionCode, versionName }}</code>. The FileProvider authority follows the application ID automatically.</td></tr><tr><td>App name and branding text</td><td><code>app/src/main/res/values/strings.xml</code> (<code>app_name</code>, <code>brand_developer</code>, <code>brand_byline</code>, <code>brand_origin</code>, <code>brand_support_email</code>, <code>brand_tagline</code>)</td></tr><tr><td>Launcher icon</td><td>Replace the emblem image referenced by <code>ic_launcher_foreground.xml</code>; adjust <code>ic_launcher_background.xml</code>; regenerate with Android Studio Image Asset Studio</td></tr><tr><td>Colours and typography</td><td><code>core/designsystem/Color.kt</code>, <code>ui/theme/Color.kt</code>, <code>Theme.kt</code>, <code>Type.kt</code>; fonts in <code>res/font/</code> (Plus Jakarta Sans, Inter, JetBrains Mono &mdash; SIL OFL 1.1)</td></tr><tr><td>PDF header accent colours</td><td><code>core/files/PdfGenerator.kt</code></td></tr></tbody></table></div>
+<div class="callout"><strong>Keeping the namespace</strong><p>You may keep <code>namespace = &quot;com.example&quot;</code> unchanged to avoid moving the Kotlin source folders; only <code>applicationId</code> needs to change for publishing.</p></div>
+
+<h2 id="part-2-mdash-first-run-setup-in-the-app">Part 2 &mdash; First-run setup in the app<a class="anchor" href="#part-2-mdash-first-run-setup-in-the-app" aria-label="Link to this section">#</a></h2>
+<p>On first launch the app shows a multi-step onboarding. After that, this order works well for a new business:</p>
+<ol class="steps"><li>Open <strong>Settings</strong> and fill in your company profile, tax/VAT/GST ID, logo, currency and date format. Set default tax, payment due days, document prefixes and terms &mdash; these are reused on every job, invoice and quotation. See <a href='settings.html'>Settings</a>.</li><li>Add your <a href='technicians.html'>technicians</a> (optional &mdash; jobs can be left unassigned).</li><li>Add <a href='customers.html'>customers</a> one by one, or import many at once from a <a href='csv-import.html'>CSV file</a>.</li><li>Create your first <a href='jobs.html'>job</a> and schedule it on the <a href='scheduling.html'>calendar</a>.</li><li>When work is done, create an <a href='invoices.html'>invoice</a>, share the PDF and record <a href='payments.html'>payments</a>.</li><li>Create your first <a href='backup-restore.html'>backup</a> and store it somewhere safe.</li></ol>
+
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="index.html" rel="prev"><small>&larr; Previous</small>Home</a><a class="next" href="requirements.html" rel="next"><small>Next &rarr;</small>Requirements</a></nav>
+<footer class="site"><span>&copy; Nitai Studio &middot; Made in India &middot; Field Service Manager Pro v1.0.0</span><span>Support: <a href="mailto:nitai.grp16@gmail.com">nitai.grp16@gmail.com</a></span></footer>
+</div></main>
+<button class="totop" id="toTop" type="button" aria-label="Back to top">&uarr;</button>
+</body>
+</html>

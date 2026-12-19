@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Requirements — Field Service Manager Pro</title>
+<meta name="description" content="Android device requirements for end users and development environment requirements (Android Studio, JDK, SDK, Gradle) for Field Service Manager Pro.">
+<meta name="author" content="Nitai Studio">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#3b5bdb">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Field Service Manager Pro Documentation">
+<meta property="og:title" content="Requirements — Field Service Manager Pro">
+<meta property="og:description" content="Android device requirements for end users and development environment requirements (Android Studio, JDK, SDK, Gradle) for Field Service Manager Pro.">
+<meta property="og:image" content="screenshots/dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Requirements", "description": "Android device requirements for end users and development environment requirements (Android Studio, JDK, SDK, Gradle) for Field Service Manager Pro.", "author": {"@type": "Organization", "name": "Nitai Studio"}, "publisher": {"@type": "Organization", "name": "Nitai Studio"}, "about": {"@type": "SoftwareApplication", "name": "Field Service Manager Pro", "operatingSystem": "Android", "applicationCategory": "BusinessApplication", "softwareVersion": "1.0.0"}}</script>
+<script>try{var t=localStorage.getItem('fsm-docs-theme')||((window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="topbar">
+  <button class="hamburger" id="menuBtn" type="button" aria-label="Open navigation menu" aria-controls="sidebar" aria-expanded="false">&#9776;</button>
+  <a class="brand" href="index.html"><span class="brand-mark">FS</span><span class="name">Field Service Manager Pro<small>Documentation &middot; by Nitai Studio</small></span></a>
+  <div class="search-wrap" role="search">
+    <span class="ico" aria-hidden="true">&#128269;</span>
+    <input id="searchInput" type="search" placeholder="Search documentation  ( / )" aria-label="Search documentation" autocomplete="off">
+    <div class="results" id="searchResults" role="listbox"></div>
+  </div>
+  <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">&#9790;</button>
+</header>
+<div class="backdrop" id="backdrop"></div>
+<nav class="sidebar" id="sidebar" aria-label="Documentation navigation"><h4>Overview</h4><a href="index.html">Home</a><a href="getting-started.html">Getting Started</a><a href="requirements.html" class="current" aria-current="page">Requirements</a><h4>Using the App</h4><a href="dashboard.html">Dashboard</a><a href="customers.html">Customers</a><a href="jobs.html">Jobs</a><a href="technicians.html">Technicians</a><a href="scheduling.html">Scheduling</a><a href="invoices.html">Invoices & Quotations</a><a href="payments.html">Payments</a><a href="reports.html">Reports & Expenses</a><a href="settings.html">Settings</a><h4>Data</h4><a href="backup-restore.html">Backup & Restore</a><a href="csv-import.html">CSV Import & Export</a><h4>Reference</h4><a href="job-status.html">Job Status Rules</a><a href="architecture.html">Architecture</a><a href="troubleshooting.html">Troubleshooting</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a><a href="changelog.html">Changelog</a><div class="by"><strong>By Nitai Studio</strong><br>Made in India &#127470;&#127475;<br>Docs for v1.0.0</div></nav>
+<main id="main"><div class="content" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Overview</span><span class="sep">/</span><span aria-current="page">Requirements</span></nav>
+<h1>Requirements</h1>
+
+<p class="lead">Requirements are shown exactly as declared in the project source.</p>
+<h2 id="for-end-users-running-the-app">For end users (running the app)<a class="anchor" href="#for-end-users-running-the-app" aria-label="Link to this section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Item</th><th>Requirement</th></tr></thead><tbody><tr><td>Operating system</td><td>Android 7.0 (API 24) or newer &mdash; <code>minSdk = 24</code></td></tr><tr><td>Layouts</td><td>Phones, foldables and tablets (adaptive layouts)</td></tr><tr><td>Internet</td><td>Not required to use the app. No INTERNET permission is declared.</td></tr><tr><td>Account / login</td><td>None. The app is single-device with no sign-in.</td></tr><tr><td>Notifications</td><td>Optional. On Android 13+ you must allow the Notifications permission for reminders.</td></tr><tr><td>Storage</td><td>Enough free space for the database, generated PDFs, exports and backups (these are written to app-private storage).</td></tr><tr><td>PDF viewer / share target</td><td>Any installed app that can open or receive PDFs, to view or send generated documents.</td></tr></tbody></table></div>
+<h2 id="for-developers-building-the-project">For developers (building the project)<a class="anchor" href="#for-developers-building-the-project" aria-label="Link to this section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Item</th><th>Value declared in source</th></tr></thead><tbody><tr><td>Language</td><td>Kotlin 2.4.21</td></tr><tr><td>UI toolkit</td><td>Jetpack Compose BOM 2026.06.01, Material 3</td></tr><tr><td>Android Gradle Plugin</td><td>9.1.1</td></tr><tr><td>Gradle wrapper</td><td>9.3.1 (bundled)</td></tr><tr><td>JDK</td><td>JDK 17 or newer (compile target is Java 11 bytecode with core library desugaring)</td></tr><tr><td>Android SDK</td><td>SDK Platform 37 installed</td></tr><tr><td>Min / Target / Compile SDK</td><td>24 / 37 / 37</td></tr><tr><td>Database</td><td>Room 2.7.0, schema version 2 (exported schemas in <code>app/schemas/</code>)</td></tr><tr><td>Dependency injection</td><td>Hilt</td></tr><tr><td>Background work</td><td>WorkManager</td></tr><tr><td>Navigation</td><td>Type-safe Navigation Compose</td></tr></tbody></table></div>
+<div class="callout"><strong>Build needs internet once</strong><p>Gradle downloads build dependencies during the first sync, even though the finished app is fully offline.</p></div>
+
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="getting-started.html" rel="prev"><small>&larr; Previous</small>Getting Started</a><a class="next" href="dashboard.html" rel="next"><small>Next &rarr;</small>Dashboard</a></nav>
+<footer class="site"><span>&copy; Nitai Studio &middot; Made in India &middot; Field Service Manager Pro v1.0.0</span><span>Support: <a href="mailto:nitai.grp16@gmail.com">nitai.grp16@gmail.com</a></span></footer>
+</div></main>
+<button class="totop" id="toTop" type="button" aria-label="Back to top">&uarr;</button>
+</body>
+</html>

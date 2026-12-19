@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field Service Manager Pro — Documentation</title>
+<meta name="description" content="Official documentation for Field Service Manager Pro by Nitai Studio: an offline-first Android app (Kotlin, Jetpack Compose) for customers, jobs, scheduling, invoices, payments, reports, backup and CSV.">
+<meta name="author" content="Nitai Studio">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#3b5bdb">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Field Service Manager Pro Documentation">
+<meta property="og:title" content="Field Service Manager Pro — Documentation">
+<meta property="og:description" content="Official documentation for Field Service Manager Pro by Nitai Studio: an offline-first Android app (Kotlin, Jetpack Compose) for customers, jobs, scheduling, invoices, payments, reports, backup and CSV.">
+<meta property="og:image" content="screenshots/dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Field Service Manager Pro \u2014 Documentation", "description": "Official documentation for Field Service Manager Pro by Nitai Studio: an offline-first Android app (Kotlin, Jetpack Compose) for customers, jobs, scheduling, invoices, payments, reports, backup and CSV.", "author": {"@type": "Organization", "name": "Nitai Studio"}, "publisher": {"@type": "Organization", "name": "Nitai Studio"}, "about": {"@type": "SoftwareApplication", "name": "Field Service Manager Pro", "operatingSystem": "Android", "applicationCategory": "BusinessApplication", "softwareVersion": "1.0.0"}}</script>
+<script>try{var t=localStorage.getItem('fsm-docs-theme')||((window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="topbar">
+  <button class="hamburger" id="menuBtn" type="button" aria-label="Open navigation menu" aria-controls="sidebar" aria-expanded="false">&#9776;</button>
+  <a class="brand" href="index.html"><span class="brand-mark">FS</span><span class="name">Field Service Manager Pro<small>Documentation &middot; by Nitai Studio</small></span></a>
+  <div class="search-wrap" role="search">
+    <span class="ico" aria-hidden="true">&#128269;</span>
+    <input id="searchInput" type="search" placeholder="Search documentation  ( / )" aria-label="Search documentation" autocomplete="off">
+    <div class="results" id="searchResults" role="listbox"></div>
+  </div>
+  <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">&#9790;</button>
+</header>
+<div class="backdrop" id="backdrop"></div>
+<nav class="sidebar" id="sidebar" aria-label="Documentation navigation"><h4>Overview</h4><a href="index.html" class="current" aria-current="page">Home</a><a href="getting-started.html">Getting Started</a><a href="requirements.html">Requirements</a><h4>Using the App</h4><a href="dashboard.html">Dashboard</a><a href="customers.html">Customers</a><a href="jobs.html">Jobs</a><a href="technicians.html">Technicians</a><a href="scheduling.html">Scheduling</a><a href="invoices.html">Invoices & Quotations</a><a href="payments.html">Payments</a><a href="reports.html">Reports & Expenses</a><a href="settings.html">Settings</a><h4>Data</h4><a href="backup-restore.html">Backup & Restore</a><a href="csv-import.html">CSV Import & Export</a><h4>Reference</h4><a href="job-status.html">Job Status Rules</a><a href="architecture.html">Architecture</a><a href="troubleshooting.html">Troubleshooting</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a><a href="changelog.html">Changelog</a><div class="by"><strong>By Nitai Studio</strong><br>Made in India &#127470;&#127475;<br>Docs for v1.0.0</div></nav>
+<main id="main"><div class="content" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a></nav>
+
+
+<div class="hero">
+  <h1>Field Service Manager Pro</h1>
+  <p>Official documentation for the offline-first Android app that helps field-service businesses manage customers, jobs, scheduling, invoices, payments, expenses and reports &mdash; entirely on the device.</p>
+  <div class="badges"><span class="badge">By Nitai Studio</span><span class="badge">Made in India</span><span class="badge">Android &bull; Kotlin &bull; Jetpack Compose</span><span class="badge">100% offline-first</span><span class="badge">v1.0.0</span></div>
+</div>
+
+<h2 id="product-information">Product information<a class="anchor" href="#product-information" aria-label="Link to this section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Item</th><th>Details</th></tr></thead><tbody><tr><td>Product</td><td>Field Service Manager Pro</td></tr><tr><td>Publisher</td><td>Nitai Studio (Made in India)</td></tr><tr><td>Marketplace</td><td>Envato CodeCanyon</td></tr><tr><td>Type</td><td>Android application source code (Android Studio / Gradle project)</td></tr><tr><td>Version</td><td>1.0.0 (initial release)</td></tr><tr><td>Technology</td><td>Kotlin, Jetpack Compose, Material 3, Room, DataStore Preferences, Hilt, WorkManager, Kotlin Coroutines &amp; Flow, Navigation Compose</td></tr><tr><td>Data storage</td><td>Local only &mdash; Room database and DataStore on the device. No backend, login, cloud sync or paid API.</td></tr><tr><td>Internet permission</td><td>The app declares no INTERNET permission. Internet is only used by other apps you choose when sharing a file.</td></tr><tr><td>Suitable for</td><td>HVAC, plumbing, electrical, appliance repair, IT maintenance, cleaning, landscaping and property-management businesses</td></tr><tr><td>Support</td><td><a href="mailto:nitai.grp16@gmail.com">nitai.grp16@gmail.com</a></td></tr></tbody></table></div>
+
+<h2 id="what-the-app-does">What the app does<a class="anchor" href="#what-the-app-does" aria-label="Link to this section">#</a></h2>
+<div class="cards">
+  <a class="card" href="dashboard.html"><h3 id="dashboard">Dashboard<a class="anchor" href="#dashboard" aria-label="Link to this section">#</a></h3><p>Revenue, profit, expenses, pending/completed jobs, unpaid invoices and today&rsquo;s schedule at a glance.</p></a>
+  <a class="card" href="customers.html"><h3 id="customers">Customers<a class="anchor" href="#customers" aria-label="Link to this section">#</a></h3><p>Directory with search, call/email/map quick actions and history.</p></a>
+  <a class="card" href="jobs.html"><h3 id="jobs">Jobs<a class="anchor" href="#jobs" aria-label="Link to this section">#</a></h3><p>Auto-numbered work orders with priority, materials, labor and a validated status workflow.</p></a>
+  <a class="card" href="scheduling.html"><h3 id="scheduling">Scheduling<a class="anchor" href="#scheduling" aria-label="Link to this section">#</a></h3><p>Day, Week and Month calendar with rescheduling and optional reminders.</p></a>
+  <a class="card" href="technicians.html"><h3 id="technicians">Technicians<a class="anchor" href="#technicians" aria-label="Link to this section">#</a></h3><p>Crew profiles with skills, availability and hourly rates.</p></a>
+  <a class="card" href="invoices.html"><h3 id="invoices-amp-quotations">Invoices &amp; quotations<a class="anchor" href="#invoices-amp-quotations" aria-label="Link to this section">#</a></h3><p>Exact decimal math, discounts, tax, quote-to-invoice and branded A4 PDF.</p></a>
+  <a class="card" href="payments.html"><h3 id="manual-payments">Manual payments<a class="anchor" href="#manual-payments" aria-label="Link to this section">#</a></h3><p>Record full or partial payments; balances recalculate automatically.</p></a>
+  <a class="card" href="reports.html"><h3 id="reports-amp-expenses">Reports &amp; expenses<a class="anchor" href="#reports-amp-expenses" aria-label="Link to this section">#</a></h3><p>Revenue vs expenses, job status, customer revenue and unpaid aging with PDF/CSV export.</p></a>
+  <a class="card" href="backup-restore.html"><h3 id="backup-amp-restore">Backup &amp; restore<a class="anchor" href="#backup-amp-restore" aria-label="Link to this section">#</a></h3><p>Checksum-validated JSON backups with Merge or Replace All restore.</p></a>
+</div>
+
+<h2 id="screenshots">Screenshots<a class="anchor" href="#screenshots" aria-label="Link to this section">#</a></h2>
+<p>These are genuine images of the app&rsquo;s Jetpack Compose interface rendered with fictional sample data. Click an image to enlarge.</p>
+<div class="gallery">
+<figure class="shot"><img src="screenshots/dashboard.png" alt="Dashboard screen showing revenue, profit, expenses, job counts and quick actions" width="1600" height="900"><figcaption><strong>Dashboard.</strong> KPIs, quick actions and today&rsquo;s schedule.</figcaption></figure>
+<figure class="shot"><img src="screenshots/job-list.png" alt="Job list screen with status filters and job cards" width="1600" height="900" loading="lazy"><figcaption><strong>Job list.</strong> Search, status filters and job cards.</figcaption></figure>
+<figure class="shot"><img src="screenshots/scheduling-calendar.png" alt="Scheduling calendar in Month view with the day&amp;rsquo;s appointments" width="1600" height="900" loading="lazy"><figcaption><strong>Scheduling calendar.</strong> Day / Week / Month views.</figcaption></figure>
+<figure class="shot"><img src="screenshots/invoice-editor.png" alt="Invoice detail screen with Record Payment, PDF, Share and Print actions" width="1600" height="900" loading="lazy"><figcaption><strong>Invoice detail.</strong> Totals, line items, PDF/share/print and payments.</figcaption></figure>
+<figure class="shot"><img src="screenshots/reports.png" alt="Reports and analytics screen with revenue versus expenses chart" width="1600" height="900" loading="lazy"><figcaption><strong>Reports.</strong> Revenue vs expenses and exports.</figcaption></figure>
+<figure class="shot"><img src="screenshots/settings.png" alt="Settings screenshot placeholder" width="1600" height="900" loading="lazy"><figcaption><strong>Settings.</strong> See the <a href='settings.html'>Settings page</a>.</figcaption></figure>
+</div>
+<p>More screenshots &mdash; the customer directory, billing list and dark theme &mdash; are on the pages for each feature.</p>
+
+<h2 id="what-is-not-included">What is not included<a class="anchor" href="#what-is-not-included" aria-label="Link to this section">#</a></h2>
+<p>To avoid confusion, these are <strong>not</strong> part of this version: cloud sync, online payment processing, GPS tracking, live currency exchange rates, multi-user login or staff accounts, and a production backend. A pre-built APK is not included in the source package &mdash; you build it from source (see <a href="getting-started.html">Getting Started</a>).</p>
+
+<h2 id="documentation-map">Documentation map<a class="anchor" href="#documentation-map" aria-label="Link to this section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>If you want to&hellip;</th><th>Read</th></tr></thead><tbody><tr><td>Open and build the project in Android Studio</td><td><a href='getting-started.html'>Getting Started</a>, <a href='requirements.html'>Requirements</a></td></tr><tr><td>Learn how to use each screen</td><td>Dashboard, Customers, Jobs, Technicians, Scheduling, Invoices, Payments, Reports, Settings (sidebar)</td></tr><tr><td>Protect or move your data</td><td><a href='backup-restore.html'>Backup &amp; Restore</a> (including Merge vs Replace All)</td></tr><tr><td>Import customers from a spreadsheet</td><td><a href='csv-import.html'>CSV Import &amp; Export</a></td></tr><tr><td>Understand how the code is organised</td><td><a href='architecture.html'>Architecture</a>, <a href='job-status.html'>Job Status Rules</a></td></tr><tr><td>Fix a problem</td><td><a href='troubleshooting.html'>Troubleshooting</a>, <a href='faq.html'>FAQ</a></td></tr></tbody></table></div>
+
+<nav class="pager" aria-label="Previous and next page"><span></span><a class="next" href="getting-started.html" rel="next"><small>Next &rarr;</small>Getting Started</a></nav>
+<footer class="site"><span>&copy; Nitai Studio &middot; Made in India &middot; Field Service Manager Pro v1.0.0</span><span>Support: <a href="mailto:nitai.grp16@gmail.com">nitai.grp16@gmail.com</a></span></footer>
+</div></main>
+<button class="totop" id="toTop" type="button" aria-label="Back to top">&uarr;</button>
+</body>
+</html>

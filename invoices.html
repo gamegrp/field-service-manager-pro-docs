@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoices &amp; Quotations — Field Service Manager Pro</title>
+<meta name="description" content="Create invoices and quotations in Field Service Manager Pro: line items, discounts, tax, exact decimal calculations, quote-to-invoice conversion, signature and branded A4 PDF.">
+<meta name="author" content="Nitai Studio">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#3b5bdb">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Field Service Manager Pro Documentation">
+<meta property="og:title" content="Invoices &amp; Quotations — Field Service Manager Pro">
+<meta property="og:description" content="Create invoices and quotations in Field Service Manager Pro: line items, discounts, tax, exact decimal calculations, quote-to-invoice conversion, signature and branded A4 PDF.">
+<meta property="og:image" content="screenshots/dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Invoices & Quotations", "description": "Create invoices and quotations in Field Service Manager Pro: line items, discounts, tax, exact decimal calculations, quote-to-invoice conversion, signature and branded A4 PDF.", "author": {"@type": "Organization", "name": "Nitai Studio"}, "publisher": {"@type": "Organization", "name": "Nitai Studio"}, "about": {"@type": "SoftwareApplication", "name": "Field Service Manager Pro", "operatingSystem": "Android", "applicationCategory": "BusinessApplication", "softwareVersion": "1.0.0"}}</script>
+<script>try{var t=localStorage.getItem('fsm-docs-theme')||((window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="topbar">
+  <button class="hamburger" id="menuBtn" type="button" aria-label="Open navigation menu" aria-controls="sidebar" aria-expanded="false">&#9776;</button>
+  <a class="brand" href="index.html"><span class="brand-mark">FS</span><span class="name">Field Service Manager Pro<small>Documentation &middot; by Nitai Studio</small></span></a>
+  <div class="search-wrap" role="search">
+    <span class="ico" aria-hidden="true">&#128269;</span>
+    <input id="searchInput" type="search" placeholder="Search documentation  ( / )" aria-label="Search documentation" autocomplete="off">
+    <div class="results" id="searchResults" role="listbox"></div>
+  </div>
+  <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">&#9790;</button>
+</header>
+<div class="backdrop" id="backdrop"></div>
+<nav class="sidebar" id="sidebar" aria-label="Documentation navigation"><h4>Overview</h4><a href="index.html">Home</a><a href="getting-started.html">Getting Started</a><a href="requirements.html">Requirements</a><h4>Using the App</h4><a href="dashboard.html">Dashboard</a><a href="customers.html">Customers</a><a href="jobs.html">Jobs</a><a href="technicians.html">Technicians</a><a href="scheduling.html">Scheduling</a><a href="invoices.html" class="current" aria-current="page">Invoices & Quotations</a><a href="payments.html">Payments</a><a href="reports.html">Reports & Expenses</a><a href="settings.html">Settings</a><h4>Data</h4><a href="backup-restore.html">Backup & Restore</a><a href="csv-import.html">CSV Import & Export</a><h4>Reference</h4><a href="job-status.html">Job Status Rules</a><a href="architecture.html">Architecture</a><a href="troubleshooting.html">Troubleshooting</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a><a href="changelog.html">Changelog</a><div class="by"><strong>By Nitai Studio</strong><br>Made in India &#127470;&#127475;<br>Docs for v1.0.0</div></nav>
+<main id="main"><div class="content" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Using the App</span><span class="sep">/</span><span aria-current="page">Invoices & Quotations</span></nav>
+<h1>Invoices & Quotations</h1>
+
+<p class="lead">The <strong>Billing</strong> tab holds both invoices and quotations in two switchable lists.</p>
+<div class="gallery" style="grid-template-columns:minmax(0,760px)"><figure class="shot"><img src="screenshots/billing.png" alt="Billing screen with an Invoices and Quotations switcher, status filters and invoice list" width="1600" height="900" loading="lazy"><figcaption><strong>Billing list.</strong> Invoices / Quotations switcher with status and balance per document.</figcaption></figure></div>
+<h2 id="features">Features<a class="anchor" href="#features" aria-label="Link to this section">#</a></h2>
+<ul>
+ <li>Itemised line items with quantity and price</li>
+ <li><strong>Discounts</strong> as a percentage or a fixed amount, and <strong>tax</strong></li>
+ <li>Exact <strong>BigDecimal</strong> calculation (subtotal, discount, tax, rounding) so totals are not affected by floating-point error</li>
+ <li>Document numbering with your configured prefixes</li>
+ <li><strong>Quote-to-invoice</strong> conversion</li>
+ <li>Terms, notes and optional <strong>signature capture</strong></li>
+ <li>Branded <strong>A4 PDF</strong> generated on the device, with Share and Print actions</li>
+ <li>Link an invoice to a job (<em>Linked Job</em>)</li>
+</ul>
+<h2 id="create-generate-and-share-an-invoice">Create, generate and share an invoice<a class="anchor" href="#create-generate-and-share-an-invoice" aria-label="Link to this section">#</a></h2>
+<ol class="steps"><li>Tap <strong>Billing</strong> and create a new document, or open an existing quotation and convert it to an invoice.</li><li>Select the customer, add line items, quantities and prices, then set discount and tax. The total is calculated with exact decimal math.</li><li>Add terms, notes and an optional signature if needed.</li><li><strong>Save</strong> the invoice.</li><li>Use the <strong>PDF</strong>, <strong>Share</strong> or <strong>Print</strong> action to produce a branded A4 PDF and send it with the Android share sheet (email, messaging, file apps).</li></ol>
+<div class="gallery" style="grid-template-columns:minmax(0,760px)"><figure class="shot"><img src="screenshots/invoice-editor.png" alt="Invoice detail with Partial status, balance due, PDF, Share, Print and Record Payment buttons, bill-to details and line items" width="1600" height="900" loading="lazy"><figcaption><strong>Invoice detail.</strong> Totals, status, line items and the Record Payment button.</figcaption></figure></div>
+<h2 id="statuses">Statuses<a class="anchor" href="#statuses" aria-label="Link to this section">#</a></h2>
+<p>Invoices carry a status shown in the list and on the detail screen, such as Draft, Sent, Unpaid, Partial, Paid and Overdue. When you <a href="payments.html">record payments</a> the app updates amount paid, balance due and the status (for example <em>Partial</em> or <em>Paid</em>).</p>
+<div class="callout"><strong>Your branding on PDFs</strong><p>The PDF uses your company profile, logo, tax ID, currency and default terms from <a href='settings.html'>Settings</a>.</p></div>
+<p>If a PDF will not generate or share, see <a href="troubleshooting.html#pdf-generation-fails">PDF generation fails</a>.</p>
+
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="scheduling.html" rel="prev"><small>&larr; Previous</small>Scheduling</a><a class="next" href="payments.html" rel="next"><small>Next &rarr;</small>Payments</a></nav>
+<footer class="site"><span>&copy; Nitai Studio &middot; Made in India &middot; Field Service Manager Pro v1.0.0</span><span>Support: <a href="mailto:nitai.grp16@gmail.com">nitai.grp16@gmail.com</a></span></footer>
+</div></main>
+<button class="totop" id="toTop" type="button" aria-label="Back to top">&uarr;</button>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troubleshooting — Field Service Manager Pro</title>
+<meta name="description" content="Troubleshooting Field Service Manager Pro: PDF generation failures, CSV import rejections, backup restore errors, missing reminders, share problems and build issues.">
+<meta name="author" content="Nitai Studio">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#3b5bdb">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Field Service Manager Pro Documentation">
+<meta property="og:title" content="Troubleshooting — Field Service Manager Pro">
+<meta property="og:description" content="Troubleshooting Field Service Manager Pro: PDF generation failures, CSV import rejections, backup restore errors, missing reminders, share problems and build issues.">
+<meta property="og:image" content="screenshots/dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Troubleshooting", "description": "Troubleshooting Field Service Manager Pro: PDF generation failures, CSV import rejections, backup restore errors, missing reminders, share problems and build issues.", "author": {"@type": "Organization", "name": "Nitai Studio"}, "publisher": {"@type": "Organization", "name": "Nitai Studio"}, "about": {"@type": "SoftwareApplication", "name": "Field Service Manager Pro", "operatingSystem": "Android", "applicationCategory": "BusinessApplication", "softwareVersion": "1.0.0"}}</script>
+<script>try{var t=localStorage.getItem('fsm-docs-theme')||((window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="topbar">
+  <button class="hamburger" id="menuBtn" type="button" aria-label="Open navigation menu" aria-controls="sidebar" aria-expanded="false">&#9776;</button>
+  <a class="brand" href="index.html"><span class="brand-mark">FS</span><span class="name">Field Service Manager Pro<small>Documentation &middot; by Nitai Studio</small></span></a>
+  <div class="search-wrap" role="search">
+    <span class="ico" aria-hidden="true">&#128269;</span>
+    <input id="searchInput" type="search" placeholder="Search documentation  ( / )" aria-label="Search documentation" autocomplete="off">
+    <div class="results" id="searchResults" role="listbox"></div>
+  </div>
+  <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">&#9790;</button>
+</header>
+<div class="backdrop" id="backdrop"></div>
+<nav class="sidebar" id="sidebar" aria-label="Documentation navigation"><h4>Overview</h4><a href="index.html">Home</a><a href="getting-started.html">Getting Started</a><a href="requirements.html">Requirements</a><h4>Using the App</h4><a href="dashboard.html">Dashboard</a><a href="customers.html">Customers</a><a href="jobs.html">Jobs</a><a href="technicians.html">Technicians</a><a href="scheduling.html">Scheduling</a><a href="invoices.html">Invoices & Quotations</a><a href="payments.html">Payments</a><a href="reports.html">Reports & Expenses</a><a href="settings.html">Settings</a><h4>Data</h4><a href="backup-restore.html">Backup & Restore</a><a href="csv-import.html">CSV Import & Export</a><h4>Reference</h4><a href="job-status.html">Job Status Rules</a><a href="architecture.html">Architecture</a><a href="troubleshooting.html" class="current" aria-current="page">Troubleshooting</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a><a href="changelog.html">Changelog</a><div class="by"><strong>By Nitai Studio</strong><br>Made in India &#127470;&#127475;<br>Docs for v1.0.0</div></nav>
+<main id="main"><div class="content" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Reference</span><span class="sep">/</span><span aria-current="page">Troubleshooting</span></nav>
+<h1>Troubleshooting</h1>
+
+<p class="lead">Find your symptom below. If a fix does not work, <a href="#contact-support">contact support</a> with the details listed at the end.</p>
+<div class="toc"><strong>Jump to</strong><ul><li><a href="#pdf-generation-fails">PDF generation fails</a></li><li><a href="#no-app-to-share-pdf">No app to open or share PDF</a></li><li><a href="#csv-import-row-is-rejected">CSV import row is rejected</a></li><li><a href="#backup-restore-fails">Backup restore fails</a></li><li><a href="#records-missing-after-restore">Records missing after restore</a></li><li><a href="#reminders-do-not-appear">Reminders do not appear</a></li><li><a href="#a-job-status-option-is-missing">A job status option is missing</a></li><li><a href="#logo-or-signature-missing-after-restore">Logo/signature missing after restore</a></li><li><a href="#gradle-sync-or-build-problems">Gradle sync or build problems</a></li></ul></div>
+
+<h2 id="pdf-generation-fails">PDF generation fails<a class="anchor" href="#pdf-generation-fails" aria-label="Link to this section">#</a></h2>
+<ul>
+ <li><strong>Check storage space.</strong> PDFs are written to app-private storage; free up space if the device is full, then retry.</li>
+ <li><strong>Check the document.</strong> Make sure it has a customer and valid line items/totals. Re-open it, save, and generate again.</li>
+ <li><strong>Check logo/signature.</strong> If you chose a company logo or signature, confirm the source image still exists. Remove and re-select the logo in Settings.</li>
+ <li><strong>Retry from the detail screen.</strong> Open the saved document and use the PDF/Share action again.</li>
+ <li><strong>Still failing?</strong> Export a JSON backup, note the exact screen and action, and contact support with your Android version and device model.</li>
+</ul>
+<h2 id="no-app-to-share-pdf">No app to open or share the PDF</h2>
+<p>If the share sheet opens but no app can handle PDF, install a PDF viewer or file-sharing app and try again.</p>
+
+<h2 id="csv-import-row-is-rejected">CSV import row is rejected<a class="anchor" href="#csv-import-row-is-rejected" aria-label="Link to this section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Cause</th><th>Fix</th></tr></thead><tbody><tr><td>Blank name</td><td>Every row needs a value in the Name column.</td></tr><tr><td>Invalid email</td><td>If the Email column is filled, it must be a valid address; fix or clear it.</td></tr><tr><td>Wrong file format</td><td>Use comma-separated CSV and keep the header <code>Name,Company,Phone,Email,Address,Notes</code>.</td></tr><tr><td>Commas inside a value</td><td>Wrap the value in double quotes, e.g. <code>"12 Lake View Road, Springfield"</code>.</td></tr><tr><td>File too large</td><td>Maximum is 5 MB. Split the file.</td></tr><tr><td>Row skipped as a duplicate</td><td>Rows matching an existing customer by name + phone + email are skipped by design.</td></tr><tr><td>Garbled characters</td><td>Save the file as UTF-8.</td></tr></tbody></table></div>
+<p>Full specification: <a href="csv-import.html">CSV Import &amp; Export</a>.</p>
+
+<h2 id="backup-restore-fails">Backup restore fails<a class="anchor" href="#backup-restore-fails" aria-label="Link to this section">#</a></h2>
+<ul>
+ <li><strong>Use a valid backup.</strong> Only JSON backups created by this app are accepted; random JSON or CSV files fail validation.</li>
+ <li><strong>Do not edit the file.</strong> It contains a manifest and checksum; manual edits break checksum validation.</li>
+ <li><strong>Checksum failed.</strong> The file may be corrupted or incomplete. Re-export from the original device and transfer it again.</li>
+ <li><strong>Version/schema mismatch.</strong> If the backup comes from an incompatible newer format, update the app to the matching or newer version first.</li>
+ <li><strong>Restore interrupted.</strong> Reopen the app, go to Backup &amp; Restore and restore again from a known-good backup. After a Replace All, prefer the most recent complete backup.</li>
+ <li><strong>Best practice.</strong> Before any restore, create a fresh snapshot/export of the current device and keep backups in two places.</li>
+</ul>
+<h2 id="records-missing-after-restore">Records missing after restore<a class="anchor" href="#records-missing-after-restore" aria-label="Link to this section">#</a></h2>
+<p>Check Dashboard counts, Customers, Jobs and Invoices. If records look missing, confirm which mode you chose: <strong>Merge</strong> skips records that already exist and never overwrites them. See <a href="backup-restore.html#merge-vs-replace-all-plain-language">Merge vs Replace All</a>.</p>
+
+<h2 id="reminders-do-not-appear">Reminders do not appear<a class="anchor" href="#reminders-do-not-appear" aria-label="Link to this section">#</a></h2>
+<ol class="steps"><li>Enable reminders in <a href='settings.html'>Settings</a>.</li><li>On Android 13+, allow the <strong>Notifications</strong> permission for the app.</li><li>Relax battery-optimisation restrictions for the app if your device delays background work.</li><li>Make sure the job has a valid appointment time in the <strong>future</strong>.</li></ol>
+
+<h2 id="a-job-status-option-is-missing">A job status option is missing<a class="anchor" href="#a-job-status-option-is-missing" aria-label="Link to this section">#</a></h2>
+<p>The app only offers valid next statuses. For example, a Pending or Scheduled job cannot be set directly to Completed; move it to <strong>In Progress</strong> first. See <a href="job-status.html">Job Status Rules</a>.</p>
+<h2 id="logo-or-signature-missing-after-restore">Logo or signature missing after restore<a class="anchor" href="#logo-or-signature-missing-after-restore" aria-label="Link to this section">#</a></h2>
+<p>Device-local logo and signature file paths are not carried across devices. Re-select the logo in <a href="settings.html">Settings</a> and re-capture signatures where needed.</p>
+
+<h2 id="gradle-sync-or-build-problems">Gradle sync or build problems<a class="anchor" href="#gradle-sync-or-build-problems" aria-label="Link to this section">#</a></h2>
+<ul>
+ <li>Confirm JDK 17+, Android SDK Platform 37 and a compatible Android Studio (AGP 9.1.1 / Gradle 9.3.1) &mdash; see <a href="requirements.html">Requirements</a>.</li>
+ <li>Gradle needs internet to download dependencies; check connection and proxy settings.</li>
+ <li>Open the folder that contains <code>settings.gradle.kts</code>, not a parent or sub-folder.</li>
+ <li>If <code>local.properties</code> is missing, let Android Studio create it or set <code>ANDROID_HOME</code> / <code>ANDROID_SDK_ROOT</code>.</li>
+ <li>For release builds, provide <code>KEYSTORE_PATH</code>, <code>STORE_PASSWORD</code> and <code>KEY_PASSWORD</code>.</li>
+</ul>
+
+<h2 id="contact-support">Contact support</h2>
+<p>Email <a href="mailto:nitai.grp16@gmail.com">nitai.grp16@gmail.com</a> with: what you were doing, the exact screen and action, the error message, your Android version and device model, and (for build problems) the Gradle output.</p>
+
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="architecture.html" rel="prev"><small>&larr; Previous</small>Architecture</a><a class="next" href="faq.html" rel="next"><small>Next &rarr;</small>FAQ</a></nav>
+<footer class="site"><span>&copy; Nitai Studio &middot; Made in India &middot; Field Service Manager Pro v1.0.0</span><span>Support: <a href="mailto:nitai.grp16@gmail.com">nitai.grp16@gmail.com</a></span></footer>
+</div></main>
+<button class="totop" id="toTop" type="button" aria-label="Back to top">&uarr;</button>
+</body>
+</html>
